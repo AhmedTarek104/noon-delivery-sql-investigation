@@ -1,0 +1,21 @@
+# Raw dataset files (download from Kaggle)
+archive (14)/
+archive (14).zip
+
+# Generated SQLite database
+data/olist.db
+
+# BOM-stripped working file (not needed in repo)
+data/product_category_name_translation_clean.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# R
+.Rhistory
